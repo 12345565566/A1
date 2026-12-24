@@ -159,7 +159,7 @@
 3750645978 Hot Pot | 火锅!!
 3813689040 Custom Base Framework
 3838111458 Weather Reimagined
-935982361 Better Workbench Management
+3819555998 Better Workbench Management - 1.7 Waylith (Unofficial)
 3787736781 Capture Expansion
 3790772000 Capture Expansion zh-pack
 3462617228 More Orders
@@ -299,8 +299,8 @@
 3282916380 Cherry Picker zh 撷英 简繁汉化
 3477405110 Milira Event Story Expand: The Tale of Milira
 3831078430 RimWorld: Waves
-3832455703 RimWorld: Waves汉化
-927155256 Simple sidearms
+3832430874 RimWorld: Waves - 简体中文汉化
+3852840657 Simple sidearms（1.7 Continue）
 3720844628 GUILD FACTION ADD-ON - Isekai RPG Leveling zh-pack
 3079295527 [QW]房间统计数据染色
 3621922658 Milira Addon: Fianchetto Variation
@@ -347,7 +347,7 @@
 3821503892 超维存储SuperDimensionalStorage
 3626456960 Milira:Wings of Democracy
 2894401734 EndlessGrowth
-3522907382 Vehicle Framework
+3014915404 Vehicle Framework
 1578693166 NewRatkinPlus
 3272638918 Advanced Mechanoids_zh
 3270713366 Pocket Sand_zh
@@ -369,8 +369,8 @@
 3598139446 Elite Raid Plus
 3540066516 Universal Blueprints
 3851653350 Adaptive Vehicle Gate 自适应载具门
-761421485 Allow Tool
-818773962 HugsLib
+3852298504 Allow Tool（1.7 Continue）
+3851066256 HugsLib (1.7 Unofficial)
 3833487148 Stylish Dialogs事件窗口优化 Event Window Optimization
 3794118396 [UR] Settlement Visit Tracker
 3422615030 瓦莱丽的米莉拉扩展包
